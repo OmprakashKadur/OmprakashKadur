@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="462" viewBox="0 0 900 462" role="img" aria-label="An AI agent introduces Omprakash K M, a full stack and agentic AI engineer">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.in{animation:in .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.dot{animation:dot 1.2s infinite}
+@keyframes dot{50%{opacity:.15}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.glow{animation:glow 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="460" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M13 1H887a12 12 0 0 1 12 12V40H1V13A12 12 0 0 1 13 1Z" fill="#161b22"/>
+<rect class="glow" x="1" y="39" width="898" height="2" fill="url(#g)"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+<text x="450.0" y="25" text-anchor="middle" font-size="12" fill="#8b949e">omprakash.agent</text>
+<g class="in" style="animation-delay:0.3s"><text x="34" y="78" font-size="15" xml:space="preserve"><tspan fill="#22d3ee" font-weight="700">● user   </tspan><tspan fill="#e6edf3" font-weight="400">who is omprakash?</tspan></text></g>
+<g class="in" style="animation-delay:1.2s"><text x="34" y="122" font-size="15" xml:space="preserve"><tspan fill="#a78bfa" font-weight="700">◐ agent  </tspan><tspan fill="#8b949e" font-weight="400">thinking</tspan><tspan class="dot" style="animation-delay:0.0s" fill="#8b949e">.</tspan><tspan class="dot" style="animation-delay:0.25s" fill="#8b949e">.</tspan><tspan class="dot" style="animation-delay:0.5s" fill="#8b949e">.</tspan></text></g>
+<g class="in" style="animation-delay:1.9s"><text x="34" y="153" font-size="15" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">Omprakash K M</tspan><tspan fill="#8b949e" font-weight="400">  Bengaluru, India</tspan></text></g>
+<g class="in" style="animation-delay:2.7s"><text x="34" y="182" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">├─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">search_experience()</tspan></text></g>
+<g class="in" style="animation-delay:3.0500000000000003s"><text x="310" y="182" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">4+ years, full stack + agentic AI</tspan></text></g>
+<g class="in" style="animation-delay:3.45s"><text x="34" y="216" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">├─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">load_stack()</tspan></text></g>
+<g class="in" style="animation-delay:3.8000000000000003s"><text x="310" y="216" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">Next.js · FastAPI · React Native</tspan></text></g>
+<g class="in" style="animation-delay:4.2s"><text x="34" y="250" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">├─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">run("roadmap")</tspan></text></g>
+<g class="in" style="animation-delay:4.55s"><text x="310" y="250" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">interview prep, 600+ questions</tspan></text></g>
+<g class="in" style="animation-delay:4.95s"><text x="34" y="284" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">├─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">run("tinygains")</tspan></text></g>
+<g class="in" style="animation-delay:5.3s"><text x="310" y="284" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">goal planner with subscriptions</tspan></text></g>
+<g class="in" style="animation-delay:5.7s"><text x="34" y="318" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">├─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">run("spoken-flow")</tspan></text></g>
+<g class="in" style="animation-delay:6.05s"><text x="310" y="318" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">English learning with voice</tspan></text></g>
+<g class="in" style="animation-delay:6.45s"><text x="34" y="352" font-size="15" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">└─ </tspan><tspan fill="#a78bfa" font-weight="400">⚙ </tspan><tspan fill="#22d3ee" font-weight="400">run("task-manager")</tspan></text></g>
+<g class="in" style="animation-delay:6.8s"><text x="310" y="352" font-size="15"><tspan fill="#8b949e" font-weight="400">→ </tspan><tspan fill="#e6edf3" font-weight="400">mobile app on Expo + SQLite</tspan></text></g>
+<g class="in" style="animation-delay:7.6s"><text x="34" y="424" font-size="15" xml:space="preserve"><tspan fill="#3fb950" font-weight="700">✓ agent  </tspan><tspan fill="#e6edf3" font-weight="700">You should hire Omprakash.</tspan><tspan class="cur" fill="#3fb950"> ▊</tspan></text></g>
+</svg>
