@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agent-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/agent-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-  <img src="assets/agent-light.svg" width="100%" alt="An AI agent introduces Omprakash K M: full stack and agentic AI engineer with 4+ years of experience in Next.js, FastAPI and React Native">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/metro-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/metro-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metro-dark.svg">
+  <img src="assets/metro-light.svg" width="100%" alt="Metro map of Omprakash K M's work: frontend, backend, AI and mobile lines, 4+ years of experience, next stop your team">
 </picture>
 
 <div align="center">
@@ -11,26 +11,26 @@
 
 </div>
 
-### `⚙ tool_results`
+### 🚉 Departures
 
-| call | returns | open |
+| line | destination | board |
 |:--|:--|:--|
-| `run("roadmap")` | **Full Stack Engineer Roadmap**: interview prep with 600+ questions, drills and mock interviews | [live ↗](https://full-stack-engineer-roadmap.vercel.app) · [code](https://github.com/OmprakashKadur/full-stack-engineer-roadmap) |
-| `run("tinygains")` | **TinyGains Planner**: yearly goals down to daily tasks, with auth and Pro subscriptions | [live ↗](https://tinygains.vercel.app) · [code](https://github.com/OmprakashKadur/tinygains_planner) |
-| `run("spoken-flow")` | **Spoken Flow**: English learning with in-browser voice recording and progress tracking | [live ↗](https://spoken-flow.vercel.app) · [code](https://github.com/OmprakashKadur/spoken-flow) |
-| `run("task-manager")` | **Task Manager Mobile**: React Native + Expo app with on-device storage, charts and notifications | [code](https://github.com/OmprakashKadur/task-manager-mobile) |
+| 🟦 Frontend | **TinyGains Planner**: yearly goals down to daily tasks, with auth and Pro subscriptions | [live ↗](https://tinygains.vercel.app) · [code](https://github.com/OmprakashKadur/tinygains_planner) |
+| 🟦 Frontend | **Spoken Flow**: English learning with in-browser voice recording and progress tracking | [live ↗](https://spoken-flow.vercel.app) · [code](https://github.com/OmprakashKadur/spoken-flow) |
+| 🟪 Full Stack + AI | **Full Stack Engineer Roadmap**: interview prep with 600+ questions, drills and mock interviews | [live ↗](https://full-stack-engineer-roadmap.vercel.app) · [code](https://github.com/OmprakashKadur/full-stack-engineer-roadmap) |
+| 🩷 Mobile | **Task Manager Mobile**: React Native + Expo app with on-device storage, charts and notifications | [code](https://github.com/OmprakashKadur/task-manager-mobile) |
 
-### `⚙ load_stack()`
+### 🗺️ All lines
 
-```yaml
-frontend: [React, Next.js, TypeScript, Tailwind CSS, Redux]
-backend:  [Python, FastAPI, Node.js, Express, Go]
-ai:       [Agentic AI, LLM apps, AI workflows]
-mobile:   [React Native, Expo]
-data:     [PostgreSQL, MongoDB, Supabase, SQLite]
-status:   open_to_work
-```
+🟦 **Frontend** React · Next.js · TypeScript · Tailwind CSS · Redux<br>
+🟩 **Backend** Python · FastAPI · Node.js · Express · Go · PostgreSQL · MongoDB · Supabase<br>
+🟪 **AI** Agentic AI · LLM apps · AI workflows<br>
+🩷 **Mobile** React Native · Expo · SQLite
 
-### `⚙ next_action()`
+---
 
-> Have a product to build or a role to fill? **[Send Omprakash a message →](mailto:kaduromee@gmail.com)**
+<div align="center">
+
+**Next stop: your team.** [Get on board →](mailto:kaduromee@gmail.com)
+
+</div>
