@@ -1,126 +1,91 @@
 <div align="center">
 
-```
-  ██████╗ ███╗   ███╗██████╗ ██████╗  █████╗ ██╗  ██╗ █████╗ ███████╗██╗  ██╗
- ██╔═══██╗████╗ ████║██╔══██╗██╔══██╗██╔══██╗██║ ██╔╝██╔══██╗██╔════╝██║  ██║
- ██║   ██║██╔████╔██║██████╔╝██████╔╝███████║█████═╝ ███████║███████╗███████║
- ██║   ██║██║╚██╔╝██║██╔═══╝ ██╔══██╗██╔══██║██╔═██╗ ██╔══██║╚════██║██╔══██║
- ╚██████╔╝██║ ╚═╝ ██║██║     ██║  ██║██║  ██║██║  ██╗██║  ██║███████║██║  ██║
-  ╚═════╝ ╚═╝     ╚═╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-```
+# Hi, I'm Omprakash K M 👋
 
-### ⚡ FRONTEND ENGINEER • REACT & NEXT.JS SPECIALIST • AI APPS
+### Full Stack Engineer · Agentic AI · Web & Mobile
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00F2FE&center=true&vCenter=true&width=650&lines=%3E_+'Building+next-gen+web+applications+with+React+%26+Next.js';%3E_+'Crafting+sleek%2C+high-performance+user+interfaces';%3E_+'Integrating+AI+models+%26+LLMs+into+modern+UIs';%3E_+'4%2B+Years+of+Frontend+Excellence+in+Bengaluru%2C+India'" alt="Terminal Typing" />
+<a href="https://techtalkswithomee.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00C2D1&center=true&vCenter=true&width=650&lines=React+%26+Next.js+on+the+front;Python+%26+FastAPI+on+the+back;Agentic+AI+in+the+middle;React+Native+in+your+pocket" alt="React and Next.js on the front, Python and FastAPI on the back, Agentic AI in the middle, React Native in your pocket" />
 </a>
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=omprakashkadur&label=VIEWS&color=00F2FE&style=flat-square)](https://github.com/omprakashkadur)
-[![Followers](https://img.shields.io/github/followers/omprakashkadur?label=FOLLOWERS&style=flat-square&color=7C3AED&labelColor=0d1117)](https://github.com/omprakashkadur)
-[![Open To Work](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-10B981?style=flat-square&labelColor=0d1117)](mailto:kaduromee@gmail.com)
-[![Location](https://img.shields.io/badge/LOCATION-BENGALURU_🇮🇳-3B82F6?style=flat-square&labelColor=0d1117)](https://techtalkswithomee.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-techtalkswithomee.com-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://techtalkswithomee.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/omprakash-k-m-926218231)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaduromee@gmail.com)
+
+![Open to work](https://img.shields.io/badge/Open_to_work-10B981?style=flat-square)
+![Bengaluru, India](https://img.shields.io/badge/📍_Bengaluru,_India-3B82F6?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=omprakashkadur&label=Profile+views&color=7C3AED&style=flat-square)
 
 </div>
 
 ---
 
-### 💻 `omprakash --info`
+## About me
 
-```syslog
-┌────────────────────────────────────────────────────────────────────────────────┐
-│  > NAME       : Omprakash K M                                                  │
-│  > ROLE       : Frontend Developer / UI Architect                              │
-│  > EXPERIENCE : 4+ Years of Building Production Web Apps                       │
-│  > STACK      : Next.js 15, React 19, TypeScript, Tailwind CSS, AI SDKs         │
-│  > LOCATION   : Bengaluru, Karnataka, India 🇮🇳                                 │
-│  > PORTFOLIO  : https://techtalkswithomee.com                                  │
-│  > EMAIL      : kaduromee@gmail.com                                            │
-│  > FUN FACT   : Turning caffeine into clean code & fluid animations ☕ ⚡       │
-└────────────────────────────────────────────────────────────────────────────────┘
-```
+I'm a full stack engineer with **4+ years of experience** taking products from idea to production: the interface, the API behind it, the mobile app next to it, and the AI that makes it smarter.
 
-<br/>
+- 🖥️ **Web:** React, Next.js, TypeScript, Tailwind CSS
+- ⚙️ **Backend:** Python, FastAPI, Node.js, Go, PostgreSQL
+- 🤖 **AI:** Agentic AI, LLM-powered applications and workflows
+- 📱 **Mobile:** React Native, Expo
 
-<table width="100%">
+## Featured work
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎯 Core Philosophy</h4>
-      <p>I specialize in building <b>lightning-fast, visually captivating, and accessible web applications</b>. My focus lies at the intersection of modern frontend architecture, intuitive UX design, and AI integrations.</p>
+      <h3>🧭 Full Stack Engineer Roadmap</h3>
+      <p>Interview prep platform for Full Stack, Agentic AI and DevOps roles: 600+ questions, spaced-repetition drills and timed mock interviews.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://full-stack-engineer-roadmap.vercel.app"><b>Live demo →</b></a> &nbsp; <a href="https://github.com/OmprakashKadur/full-stack-engineer-roadmap">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚡ What I'm Up To</h4>
-      <ul>
-        <li>🔭 <b>Building:</b> AI-first Web Applications & Custom UI Component Systems</li>
-        <li>🌱 <b>Learning:</b> LLM Agent Workflows, Server Components & Performance Optimization</li>
-        <li>💬 <b>Ask Me About:</b> React, Next.js, TypeScript, State Management & Tailwind</li>
-      </ul>
+      <h3>🌱 TinyGains Planner</h3>
+      <p>Goal planner that breaks yearly goals down to daily tasks, with drag-and-drop planning, focus tracking, auth and Pro subscriptions.</p>
+      <p><code>Next.js 15</code> <code>Supabase</code> <code>Razorpay</code></p>
+      <p><a href="https://tinygains.vercel.app"><b>Live demo →</b></a> &nbsp; <a href="https://github.com/OmprakashKadur/tinygains_planner">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ Spoken Flow</h3>
+      <p>English learning app for words, public speaking, interviews and office conversations, with in-browser voice recording and progress tracking.</p>
+      <p><code>Next.js</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://spoken-flow.vercel.app"><b>Live demo →</b></a> &nbsp; <a href="https://github.com/OmprakashKadur/spoken-flow">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Task Manager Mobile</h3>
+      <p>Cross-platform task manager with on-device storage, notifications, charts and fluid native animations.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>SQLite</code> <code>Zustand</code></p>
+      <p><a href="https://github.com/OmprakashKadur/task-manager-mobile"><b>Code →</b></a></p>
     </td>
   </tr>
 </table>
 
----
-
-### 🛠️ Tech Stack Matrix
+## Tech stack
 
 <div align="center">
 
-#### 🚀 Languages & Frameworks
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,styledcomponents,redux&perline=9" alt="Frontend Stack" />
-  </a>
-</p>
+**Frontend & Mobile**
 
-#### 🤖 AI, Backend & Databases
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,go,postgres,mongodb,graphql&perline=6" alt="Backend & AI Stack" />
-  </a>
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, HTML, CSS" />
 
-#### 🛠️ Tooling & Infrastructure
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman,jest,vite&perline=8" alt="Tools" />
-  </a>
-</p>
+**Backend, AI & Data**
 
-</div>
+<img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,express,go,postgres,mongodb,supabase" alt="Python, FastAPI, Node.js, Express, Go, PostgreSQL, MongoDB, Supabase" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman,jest,vite" alt="Git, GitHub, VS Code, Figma, Vercel, Postman, Jest, Vite" />
 
 </div>
 
 ---
 
-### 🌐 Connect With Me
-
 <div align="center">
 
-<p>
-  <a href="https://techtalkswithomee.com" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-techtalkswithomee.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/omprakash-k-m-926218231" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-Omprakash_K_M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:kaduromee@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-kaduromee@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/kadur_omee" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-kadur__omee-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
-<br/>
-
-```
-  ┌─────────────────────────────────────────────────────────────┐
-  │  ⚡ "The best way to predict the future is to invent it."    │
-  └─────────────────────────────────────────────────────────────┘
-```
+**Have a product to build or a role to fill?** [Let's talk](mailto:kaduromee@gmail.com) · [Blog](https://techtalkswithomee.com) · [Instagram](https://instagram.com/kadur_omee)
 
 </div>
