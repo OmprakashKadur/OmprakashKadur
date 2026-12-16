@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-label="Omprakash K M's skills and projects drawn as a metro map">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.draw{stroke-dasharray:1 1;animation:draw 1.6s ease-in-out both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.pop{animation:pop .5s ease-out both}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+.ring{animation:ring 2s ease-in-out infinite}
+@keyframes ring{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.train{display:none}}
+</style>
+<rect x="1" y="1" width="898" height="498" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text x="40" y="52" text-anchor="start" font-size="28" font-weight="700" fill="#1f2328">OMPRAKASH K M</text>
+<text x="40" y="77" text-anchor="start" font-size="12" font-weight="400" fill="#59636e">FULL STACK + AGENTIC AI · BENGALURU METRO</text>
+<text x="40" y="130" text-anchor="start" font-size="11" font-weight="700" fill="#0e7490">FRONTEND LINE</text>
+<path class="draw" pathLength="1" d="M40 150H580L691 261H750" fill="none" stroke="#0e7490" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.0s"/>
+<g class="pop" style="animation-delay:1.20s"><circle cx="160" cy="150" r="9" fill="#ffffff" stroke="#0e7490" stroke-width="4"/><text x="160" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">React · Next.js</text></g>
+<g class="pop" style="animation-delay:1.50s"><circle cx="330" cy="150" r="9" fill="#ffffff" stroke="#0e7490" stroke-width="4"/><text x="330" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Spoken Flow</text></g>
+<g class="pop" style="animation-delay:1.80s"><circle cx="500" cy="150" r="9" fill="#ffffff" stroke="#0e7490" stroke-width="4"/><text x="500" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">TinyGains</text></g>
+<g class="train"><rect x="-13" y="-5" width="26" height="10" rx="5" fill="#1f2328" stroke="#0e7490" stroke-width="2.5"/><animateMotion path="M40 150H580L691 261H750" dur="6.0s" begin="0.0s" repeatCount="indefinite" rotate="auto"/></g>
+<text x="40" y="220" text-anchor="start" font-size="11" font-weight="700" fill="#1a7f37">BACKEND LINE</text>
+<path class="draw" pathLength="1" d="M40 240H580L617 277H750" fill="none" stroke="#1a7f37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.25s"/>
+<g class="pop" style="animation-delay:1.45s"><circle cx="160" cy="240" r="9" fill="#ffffff" stroke="#1a7f37" stroke-width="4"/><text x="160" y="271" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Python · FastAPI</text></g>
+<g class="pop" style="animation-delay:1.75s"><circle cx="330" cy="240" r="9" fill="#ffffff" stroke="#1a7f37" stroke-width="4"/><text x="330" y="271" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Node.js · Go</text></g>
+<g class="pop" style="animation-delay:2.05s"><circle cx="500" cy="240" r="9" fill="#ffffff" stroke="#1a7f37" stroke-width="4"/><text x="500" y="271" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Postgres</text></g>
+<g class="train"><rect x="-13" y="-5" width="26" height="10" rx="5" fill="#1f2328" stroke="#1a7f37" stroke-width="2.5"/><animateMotion path="M40 240H580L617 277H750" dur="6.9s" begin="0.6s" repeatCount="indefinite" rotate="auto"/></g>
+<text x="40" y="310" text-anchor="start" font-size="11" font-weight="700" fill="#6d28d9">AI LINE</text>
+<path class="draw" pathLength="1" d="M40 330H580L617 293H750" fill="none" stroke="#6d28d9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.5s"/>
+<g class="pop" style="animation-delay:1.70s"><circle cx="160" cy="330" r="9" fill="#ffffff" stroke="#6d28d9" stroke-width="4"/><text x="160" y="361" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">LLM apps</text></g>
+<g class="pop" style="animation-delay:2.00s"><circle cx="330" cy="330" r="9" fill="#ffffff" stroke="#6d28d9" stroke-width="4"/><text x="330" y="361" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Agentic AI</text></g>
+<g class="pop" style="animation-delay:2.30s"><circle cx="500" cy="330" r="9" fill="#ffffff" stroke="#6d28d9" stroke-width="4"/><text x="500" y="361" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">AI workflows</text></g>
+<g class="train"><rect x="-13" y="-5" width="26" height="10" rx="5" fill="#1f2328" stroke="#6d28d9" stroke-width="2.5"/><animateMotion path="M40 330H580L617 293H750" dur="7.8s" begin="1.2s" repeatCount="indefinite" rotate="auto"/></g>
+<text x="40" y="400" text-anchor="start" font-size="11" font-weight="700" fill="#bf3989">MOBILE LINE</text>
+<path class="draw" pathLength="1" d="M40 420H580L691 309H750" fill="none" stroke="#bf3989" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.75s"/>
+<g class="pop" style="animation-delay:1.95s"><circle cx="160" cy="420" r="9" fill="#ffffff" stroke="#bf3989" stroke-width="4"/><text x="160" y="451" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">React Native</text></g>
+<g class="pop" style="animation-delay:2.25s"><circle cx="330" cy="420" r="9" fill="#ffffff" stroke="#bf3989" stroke-width="4"/><text x="330" y="451" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Expo · SQLite</text></g>
+<g class="pop" style="animation-delay:2.55s"><circle cx="500" cy="420" r="9" fill="#ffffff" stroke="#bf3989" stroke-width="4"/><text x="500" y="451" text-anchor="middle" font-size="11.5" font-weight="400" fill="#1f2328">Task Manager</text></g>
+<g class="train"><rect x="-13" y="-5" width="26" height="10" rx="5" fill="#1f2328" stroke="#bf3989" stroke-width="2.5"/><animateMotion path="M40 420H580L691 309H750" dur="8.7s" begin="1.7999999999999998s" repeatCount="indefinite" rotate="auto"/></g>
+<rect x="727" y="244" width="40" height="82" rx="20" fill="#ffffff" stroke="#1f2328" stroke-width="4"/>
+<circle class="ring" cx="747" cy="285" r="10" fill="#1f2328"/>
+<text x="810" y="270" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2328">4+</text>
+<text x="810" y="294" text-anchor="middle" font-size="11" font-weight="400" fill="#59636e">YEARS</text>
+<text x="800" y="365" text-anchor="middle" font-size="11" font-weight="400" fill="#59636e">NEXT STOP</text>
+<text x="800" y="389" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2328">YOUR TEAM →</text>
+</svg>
