@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/metro-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/metro-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metro-dark.svg">
-  <img src="assets/metro-light.svg" width="100%" alt="Metro map of Omprakash K M's work: frontend, backend, AI and mobile lines, 4+ years of experience, next stop your team">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pcb-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/pcb-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pcb-dark.svg">
+  <img src="assets/pcb-light.svg" width="100%" alt="Omprakash K M as a circuit board: a CPU wired to frontend, backend, agentic AI and mobile chips, with live apps playing on an LCD">
 </picture>
 
 <div align="center">
@@ -11,26 +11,28 @@
 
 </div>
 
-### 🚉 Departures
+### 🔌 DS1 · On the display
 
-| line | destination | board |
+| output | project | open |
 |:--|:--|:--|
-| 🟦 Frontend | **TinyGains Planner**: yearly goals down to daily tasks, with auth and Pro subscriptions | [live ↗](https://tinygains.vercel.app) · [code](https://github.com/OmprakashKadur/tinygains_planner) |
-| 🟦 Frontend | **Spoken Flow**: English learning with in-browser voice recording and progress tracking | [live ↗](https://spoken-flow.vercel.app) · [code](https://github.com/OmprakashKadur/spoken-flow) |
-| 🟪 Full Stack + AI | **Full Stack Engineer Roadmap**: interview prep with 600+ questions, drills and mock interviews | [live ↗](https://full-stack-engineer-roadmap.vercel.app) · [code](https://github.com/OmprakashKadur/full-stack-engineer-roadmap) |
-| 🩷 Mobile | **Task Manager Mobile**: React Native + Expo app with on-device storage, charts and notifications | [code](https://github.com/OmprakashKadur/task-manager-mobile) |
+| 🟢 `LED1` | **TinyGains Planner**: yearly goals down to daily tasks, with auth and Pro subscriptions | [live ↗](https://tinygains.vercel.app) · [code](https://github.com/OmprakashKadur/tinygains_planner) |
+| 🟢 `LED2` | **Spoken Flow**: English learning with in-browser voice recording and progress tracking | [live ↗](https://spoken-flow.vercel.app) · [code](https://github.com/OmprakashKadur/spoken-flow) |
+| 🟢 `LED3` | **Full Stack Engineer Roadmap**: interview prep with 600+ questions, drills and mock interviews | [live ↗](https://full-stack-engineer-roadmap.vercel.app) · [code](https://github.com/OmprakashKadur/full-stack-engineer-roadmap) |
+| 🟢 `U4` | **Task Manager Mobile**: React Native + Expo app with on-device storage, charts and notifications | [code](https://github.com/OmprakashKadur/task-manager-mobile) |
 
-### 🗺️ All lines
+### 🧩 Bill of materials
 
-🟦 **Frontend** React · Next.js · TypeScript · Tailwind CSS · Redux<br>
-🟩 **Backend** Python · FastAPI · Node.js · Express · Go · PostgreSQL · MongoDB · Supabase<br>
-🟪 **AI** Agentic AI · LLM apps · AI workflows<br>
-🩷 **Mobile** React Native · Expo · SQLite
+| ref | component | parts |
+|:--|:--|:--|
+| `U1` | Frontend | React · Next.js · TypeScript · Tailwind CSS · Redux |
+| `U2` | Backend | Python · FastAPI · Node.js · Express · Go · PostgreSQL · MongoDB · Supabase |
+| `U3` | Agentic AI | AI agents · LLM apps · AI workflows |
+| `U4` | Mobile | React Native · Expo · SQLite |
 
 ---
 
 <div align="center">
 
-**Next stop: your team.** [Get on board →](mailto:kaduromee@gmail.com)
+`J1 ▸ NEXT: YOUR TEAM` &nbsp; [**Connect →**](mailto:kaduromee@gmail.com)
 
 </div>
